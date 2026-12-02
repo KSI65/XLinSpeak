@@ -4,7 +4,7 @@
 
 #include "utils.h"
 
-#define XPLM200
+#define XPLM400
 #define APL 0
 #define IBM 0
 #define LIN 1
