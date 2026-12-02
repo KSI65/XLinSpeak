@@ -36,7 +36,6 @@ t_modrm_variants modrm[] = {{0x00, 0x00, {0, 0}, {0, 0}}};
 t_modrm_variants modrm_byte[] = {{0x00, 0x00, {1, 1}, {0, 0}}};
 t_modrm_variants no_modrm_imm8[] = {{0x00, 0x00, {1, 1}, {0, 0}}};
 t_modrm_variants no_modrm_imm16_32[] = {{0x00, 0x00, {4, 2}, {0, 0}}};
-t_modrm_variants no_modrm_imm16_32[] = {{0x00, 0x00, {4, 2}, {0, 0}}};
 t_modrm_variants modrm_f6[] = {
   {0x38, 0x00, {1, 1}, {0, 0}}, // TEST r/m8, imm8 (reg = 0)
   {0x38, 0x08, {1, 1}, {0, 0}}, // TEST r/m8, imm8 (reg = 1)
